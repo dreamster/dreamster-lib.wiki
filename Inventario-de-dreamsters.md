@@ -3,11 +3,11 @@ Dreamster 2.0:
 
     1: armado completo
 
-    2: armado completo
+    2: armado completo - calibración (-10, 0)
 
     3: armado completo
 
-    4: armado completo
+    4: armado completo - calibración (0, 0)
 
     5: armado completo
 
